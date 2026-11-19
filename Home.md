@@ -1,3 +1,5 @@
+## AI Provider Azure
+
 Connect Azure-hosted models to Backdrop for chat, image analysis, embeddings, or image generation. You choose which Azure deployments your site can use.
 
 ## Set up Backdrop
